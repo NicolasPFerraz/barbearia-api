@@ -1,3 +1,4 @@
 .env
 .opencode
 .vscode/
+node_modules/
